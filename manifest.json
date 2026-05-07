@@ -1,0 +1,19 @@
+{
+  "name": "FinFlow — Finanças Pessoais",
+  "short_name": "FinFlow",
+  "description": "Controle suas finanças pessoais de forma simples e poderosa.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0f14",
+  "theme_color": "#0f0f14",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='80' fill='%237c6ffd'/%3E%3Cpath d='M100 300 L200 180 L290 240 L400 120' stroke='white' stroke-width='32' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["finance", "productivity"],
+  "lang": "pt-BR"
+}
