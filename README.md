@@ -16,13 +16,6 @@
 - **Dark/Light mode** com persistência
 - **PWA** — instalável, funciona offline
 
-## Deploy no GitHub Pages
-
-1. Crie um repositório no GitHub (ex: `finflow`)
-2. Faça upload dos 3 arquivos: `index.html`, `manifest.json`, `sw.js`
-3. Vá em **Settings → Pages → Source**: selecione `main` branch, pasta `/root`
-4. Aguarde ~1 minuto e acesse `https://seuuser.github.io/finflow`
-
 ## Tecnologias
 
 | Tecnologia | Uso |
@@ -45,4 +38,4 @@ Todos os dados ficam **exclusivamente no seu navegador** via `localStorage`. Nen
 
 ---
 
-Feito de ❤️ para controle financeiro pessoal simples e poderoso.
+Feito de coração para o seu controle financeiro pessoal simples e prático.
